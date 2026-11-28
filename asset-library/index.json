@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "props": {
+    "flashcard_cross": {
+      "file": "props/flashcard_cross.png",
+      "tags": [
+        "flashcard",
+        "card",
+        "number",
+        "math",
+        "wrong",
+        "cross",
+        "study",
+        "memorize"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "question_bubble": {
+      "file": "props/question_bubble.png",
+      "tags": [
+        "question",
+        "why",
+        "confused",
+        "wonder",
+        "bubble",
+        "ask",
+        "doubt"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "music_notes": {
+      "file": "props/music_notes.png",
+      "tags": [
+        "music",
+        "song",
+        "melody",
+        "memorize",
+        "audio",
+        "sound",
+        "rhythm"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "brain_spark": {
+      "file": "props/brain_spark.png",
+      "tags": [
+        "brain",
+        "mind",
+        "think",
+        "learning",
+        "memory",
+        "neuroscience",
+        "idea",
+        "focus"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "monster_cup": {
+      "file": "props/monster_cup.png",
+      "tags": [
+        "monster",
+        "cup",
+        "snack",
+        "feed",
+        "toddler",
+        "game",
+        "play",
+        "kids"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "strawberry": {
+      "file": "props/strawberry.png",
+      "tags": [
+        "strawberry",
+        "fruit",
+        "food",
+        "snack",
+        "count",
+        "toddler",
+        "eat"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "number_blocks": {
+      "file": "props/number_blocks.png",
+      "tags": [
+        "numbers",
+        "blocks",
+        "123",
+        "counting",
+        "toys",
+        "kids",
+        "math",
+        "play"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:34"
+    },
+    "calendar_3days": {
+      "file": "props/calendar_3days.png",
+      "tags": [
+        "calendar",
+        "3 days",
+        "days",
+        "schedule",
+        "routine",
+        "habit",
+        "plan",
+        "check"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "trophy_star": {
+      "file": "props/trophy_star.png",
+      "tags": [
+        "star",
+        "trophy",
+        "win",
+        "success",
+        "reward",
+        "celebrate",
+        "achievement"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "lightbulb": {
+      "file": "props/lightbulb.png",
+      "tags": [
+        "idea",
+        "lightbulb",
+        "aha",
+        "insight",
+        "solution",
+        "tip",
+        "bright"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "book_open": {
+      "file": "props/book_open.png",
+      "tags": [
+        "book",
+        "read",
+        "story",
+        "reading",
+        "education",
+        "study",
+        "page"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "checklist": {
+      "file": "props/checklist.png",
+      "tags": [
+        "checklist",
+        "list",
+        "tasks",
+        "steps",
+        "todo",
+        "done",
+        "check"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "clock_timer": {
+      "file": "props/clock_timer.png",
+      "tags": [
+        "clock",
+        "timer",
+        "time",
+        "minutes",
+        "speed",
+        "deadline",
+        "wait"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "heart_care": {
+      "file": "props/heart_care.png",
+      "tags": [
+        "heart",
+        "love",
+        "care",
+        "health",
+        "parenting",
+        "emotion",
+        "kindness"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "sparking_server": {
+      "file": "props/sparking_server.png",
+      "tags": [
+        "alert",
+        "crash",
+        "hardware",
+        "production",
+        "rack",
+        "server",
+        "sparking"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:11"
+    },
+    "brick_wall_block": {
+      "file": "props/brick_wall_block.png",
+      "tags": [
+        "barrier",
+        "block",
+        "brick",
+        "cpu",
+        "hardware",
+        "ram",
+        "wall"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:11"
+    },
+    "velvet_rope_door": {
+      "file": "props/velvet_rope_door.png",
+      "tags": [
+        "door",
+        "kernel",
+        "order",
+        "restaurant",
+        "rope",
+        "slip",
+        "syscall",
+        "velvet"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:12"
+    },
+    "kitchen_stove": {
+      "file": "props/kitchen_stove.png",
+      "tags": [
+        "chef",
+        "cpu",
+        "fire",
+        "hardware",
+        "kitchen",
+        "stove"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:12"
+    },
+    "privilege_rings": {
+      "file": "props/privilege_rings.png",
+      "tags": [
+        "kernel",
+        "privilege",
+        "ring0",
+        "ring3",
+        "rings",
+        "security",
+        "segfault"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:12"
+    },
+    "syscall_roundtrip": {
+      "file": "props/syscall_roundtrip.png",
+      "tags": [
+        "border",
+        "data",
+        "packet",
+        "read",
+        "roundtrip",
+        "syscall"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:13"
+    },
+    "juggling_tasks": {
+      "file": "props/juggling_tasks.png",
+      "tags": [
+        "context",
+        "cpu",
+        "juggle",
+        "juggling",
+        "memory",
+        "switch",
+        "tasks",
+        "virtual"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:13"
+    },
+    "terminal_strace": {
+      "file": "props/terminal_strace.png",
+      "tags": [
+        "cli",
+        "linux",
+        "proc",
+        "strace",
+        "syscall",
+        "terminal"
+      ],
+      "source": "custom_svg",
+      "created_at": "2026-11-27T16:27:13"
+    }
+  },
+  "poses": {
+    "curious": {
+      "file": "poses/curious.png",
+      "tags": [
+        "curious",
+        "thinking",
+        "wonder",
+        "question",
+        "hmm"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "frustrated": {
+      "file": "poses/frustrated.png",
+      "tags": [
+        "frustrated",
+        "overwhelmed",
+        "stressed",
+        "angry",
+        "stuck"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "excited": {
+      "file": "poses/excited.png",
+      "tags": [
+        "excited",
+        "eureka",
+        "aha",
+        "joy",
+        "wow"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "explaining": {
+      "file": "poses/explaining.png",
+      "tags": [
+        "explaining",
+        "pointing",
+        "teaching",
+        "showing",
+        "guide"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "happy": {
+      "file": "poses/happy.png",
+      "tags": [
+        "happy",
+        "celebrating",
+        "cheer",
+        "win",
+        "smile"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:35"
+    },
+    "shocked": {
+      "file": "poses/shocked.png",
+      "tags": [
+        "shocked",
+        "surprised",
+        "omg",
+        "amazed"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:36"
+    },
+    "teaching": {
+      "file": "poses/teaching.png",
+      "tags": [
+        "teaching",
+        "confident",
+        "expert",
+        "glasses",
+        "mentor"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:36"
+    },
+    "sad": {
+      "file": "poses/sad.png",
+      "tags": [
+        "sad",
+        "disappointed",
+        "down",
+        "cry"
+      ],
+      "source": "builtin",
+      "created_at": "2026-11-27T15:34:36"
+    }
+  }
+}

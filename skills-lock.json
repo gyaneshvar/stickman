@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "directing-stickman-videos": {
+      "source": "/tmp/stickman-video-director",
+      "sourceType": "local",
+      "computedHash": "ec92ffcfd2e4bd60bcea11bcfa16701c5b3a6b1683242cfe694d964918e8bf72"
+    }
+  }
+}

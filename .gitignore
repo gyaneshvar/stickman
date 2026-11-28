@@ -1,0 +1,18 @@
+# OS & Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Rendered project outputs & media
+*-16x9/
+*-9x16/
+inputschema/
+*.mp4
+*.wav
+*.mp3
+*.ogg
+*.vtt
+*.srt
