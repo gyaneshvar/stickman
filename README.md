@@ -20,9 +20,10 @@ flowchart LR
 
 1. **Gems / LLM Layer**: Generates a valid `stickman-video-spec-v1` JSON file adhering to strict layout and anti-collision zones.
 2. **Compiler Layer (`scripts/compile_spec.py`)**:
-   - Synthesizes neural audio using `edge-tts`.
+   - Synthesizes neural audio using `edge-tts` with language and gender selection (`en-US-ChristopherNeural` / `en-US-JennyNeural` for English, `hi-IN-MadhurNeural` / `hi-IN-SwaraNeural` when `meta.voice.language` starts with `hi`, or an explicit `meta.voice.name`).
+   - Searches `asset-library/` via `scripts/asset_library.py` to reuse existing poses and props, or renders inline `320x320` SVGs to PNG and indexes them for future reuse.
    - Extracts exact word timestamps and auto-splits captions into single-line cues ($\le 50$ chars).
-   - Builds shot sequences, audio beds, and micro-motion keyframes ($\le 2.0$s interval to satisfy B1 activity gates).
+   - Builds shot sequences, audio beds, pastel backdrop cards, and micro-motion keyframes ($\le 2.0$s interval to satisfy B1 activity gates).
    - Outputs an executable `project.json`.
 3. **Autopilot Engine (`directing-stickman-videos`)**:
    - Validates schema, renders headless canvas layers via `@napi-rs/canvas` and `sharp`.
@@ -35,21 +36,17 @@ flowchart LR
 ```
 stickman/
 ├── README.md                                  # This documentation
+├── .gitignore                                 # Ignores generated *-16x9/, *-9x16/, and media outputs
 ├── schemas/
-│   └── stickman-video-spec-v1.json            # JSON Schema for Gem output
+│   └── stickman-video-spec-v1.json            # JSON Schema for Gem / LLM output
 ├── scripts/
-│   └── compile_spec.py                        # Compiler: spec JSON -> project.json + audio
-├── inputschema/
-│   └── test.json                              # Example spec (DNS Explainer)
-├── dns-explainer-16x9/                        # Compiled & rendered project from test.json
-│   ├── project.json
-│   ├── narration.wav
-│   └── output/
-│       ├── film.mp4                           # Final rendered video
-│       ├── film-contact-sheet.png             # Review contact sheet
-│       └── film.srt                           # Subtitles
-├── two-minute-rule-16x9/                      # 105s explainer project
-│   └── output/film.mp4
+│   ├── compile_spec.py                        # Compiler: spec JSON -> project.json + audio
+│   ├── asset_library.py                       # Search-first prop/pose asset registry & SVG indexer
+│   └── art_generator.mjs                      # Pastel backdrop & fallback B1 art generator
+├── asset-library/
+│   ├── index.json                             # Tag index for reusable poses & props
+│   ├── poses/                                 # Reusable expressive stickman poses
+│   └── props/                                 # Reusable 320x320 hand-drawn prop PNGs
 └── .agents/skills/directing-stickman-videos/   # Autopilot skill engine & assets
 ```
 
@@ -167,8 +164,11 @@ When adjusting or extending the compiler, ensure the following requirements are 
 
 ---
 
-## Working Examples
+## Asset Library & Multilingual Voice
 
-Check out the completed reference projects in this repository:
-* **The 2-Minute Rule Explainer (105s)**: [two-minute-rule-16x9/output/film.mp4](two-minute-rule-16x9/output/film.mp4)
-* **DNS Outage Explainer (40s)**: [dns-explainer-16x9/output/film.mp4](dns-explainer-16x9/output/film.mp4)
+* **Search-first props**: List or search indexed assets before generating new ones:
+  ```bash
+  python3 scripts/asset_library.py list
+  python3 scripts/asset_library.py search "server kernel"
+  ```
+* **Hindi & custom voices**: Set `meta.voice.language` to `"hi-IN"` (uses `hi-IN-MadhurNeural` / `hi-IN-SwaraNeural`) or provide an explicit `meta.voice.name` in your spec JSON. Rendered project folders (`*-16x9/`, `*-9x16/`) and media files are git-ignored by default.
